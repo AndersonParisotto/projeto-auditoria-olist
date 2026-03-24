@@ -1,0 +1,10 @@
+# Ignorar todos os arquivos CSV
+*.csv
+
+# Ignorar pastas de ambiente virtual (se você criou uma)
+venv/
+.env
+__pycache__/
+
+# Ignorar arquivos temporários do Jupyter
+.ipynb_checkpoints/
