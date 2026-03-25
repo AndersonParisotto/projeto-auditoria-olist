@@ -3,6 +3,7 @@
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
+![Visitantes](https://visitor-badge.laobi.icu/badge?page_id=AndersonParisotto.projeto-auditoria-olist)
 
 ## Objetivo do Projeto
 Este projeto foi desenvolvido para automatizar a auditoria de mais de **3.000 vendedores** em um ecossistema de marketplace. O foco foi cruzar métricas financeiras, eficiência logística e satisfação do cliente (NPS/Reviews) para gerar uma **Matriz de Auditoria Estratégica**.
